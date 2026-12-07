@@ -1,0 +1,29 @@
+name: Phone
+options:
+  bundleIdPrefix: com.larp
+  deploymentTarget:
+    iOS: "26.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MARKETING_VERSION: "27.0"
+    CURRENT_PROJECT_VERSION: "1"
+
+targets:
+  Phone:
+    type: application
+    platform: iOS
+    sources:
+      - path: Phone27/Sources
+      - path: Phone27/Assets.xcassets
+    settings:
+      base:
+        PRODUCT_NAME: Phone
+        PRODUCT_BUNDLE_IDENTIFIER: com.larp.phone27
+        INFOPLIST_FILE: Phone27/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1"
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
